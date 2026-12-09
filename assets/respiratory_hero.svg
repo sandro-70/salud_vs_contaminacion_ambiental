@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" fill="none">
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF2E7"/>
+      <stop offset="100%" stop-color="#F5E6D5"/>
+    </linearGradient>
+    <linearGradient id="smogGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7D7C5" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#D9C5B0" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Cream Background -->
+  <rect width="360" height="190" rx="12" fill="url(#bgSky)"/>
+
+  <!-- Subtle Smog Clouds -->
+  <ellipse cx="75" cy="52" rx="46" ry="18" fill="#EFE1D1" opacity="0.7"/>
+  <ellipse cx="185" cy="36" rx="58" ry="20" fill="#EFE1D1" opacity="0.65"/>
+  <ellipse cx="292" cy="55" rx="48" ry="18" fill="#EFE1D1" opacity="0.7"/>
+
+  <!-- City Skyline Silhouette -->
+  <g fill="#E5D6C5" opacity="0.85">
+    <rect x="20" y="96" width="28" height="94" rx="2"/>
+    <rect x="52" y="72" width="34" height="118" rx="2"/>
+    <rect x="92" y="108" width="24" height="82" rx="2"/>
+    <rect x="132" y="64" width="30" height="126" rx="2"/>
+    <rect x="168" y="84" width="40" height="106" rx="2"/>
+    <rect x="216" y="56" width="32" height="134" rx="2"/>
+    <rect x="254" y="88" width="36" height="102" rx="2"/>
+    <rect x="296" y="76" width="42" height="114" rx="2"/>
+  </g>
+  <!-- Subtle Building Windows -->
+  <g fill="#F8EDE0" opacity="0.7">
+    <rect x="58" y="82" width="6" height="6" rx="1"/><rect x="70" y="82" width="6" height="6" rx="1"/>
+    <rect x="58" y="95" width="6" height="6" rx="1"/><rect x="70" y="95" width="6" height="6" rx="1"/>
+    <rect x="139" y="74" width="6" height="6" rx="1"/><rect x="150" y="74" width="6" height="6" rx="1"/>
+    <rect x="139" y="88" width="6" height="6" rx="1"/><rect x="150" y="88" width="6" height="6" rx="1"/>
+    <rect x="223" y="66" width="6" height="6" rx="1"/><rect x="234" y="66" width="6" height="6" rx="1"/>
+    <rect x="223" y="80" width="6" height="6" rx="1"/><rect x="234" y="80" width="6" height="6" rx="1"/>
+    <rect x="304" y="88" width="6" height="6" rx="1"/><rect x="316" y="88" width="6" height="6" rx="1"/>
+  </g>
+
+  <!-- Subtle Smog Horizon Haze -->
+  <rect x="0" y="130" width="360" height="60" fill="url(#smogGrad)"/>
+
+  <!-- Airborne Particulate / Pollution Motifs (PM2.5 & NO2) -->
+  <g stroke="#9D836A" stroke-width="1.3" fill="#B59B82">
+    <!-- Particle 1 -->
+    <circle cx="152" cy="32" r="6.5" opacity="0.8"/>
+    <line x1="152" y1="22" x2="152" y2="25"/><line x1="152" y1="39" x2="152" y2="42"/>
+    <line x1="142" y1="32" x2="145" y2="32"/><line x1="159" y1="32" x2="162" y2="32"/>
+    <line x1="145" y1="25" x2="147" y2="27"/><line x1="157" y1="37" x2="159" y2="39"/>
+    <line x1="159" y1="25" x2="157" y2="27"/><line x1="147" y1="37" x2="145" y2="39"/>
+    <!-- Particle 2 -->
+    <circle cx="258" cy="40" r="5" opacity="0.7"/>
+    <line x1="258" y1="32" x2="258" y2="35"/><line x1="258" y1="45" x2="258" y2="48"/>
+    <line x1="250" y1="40" x2="253" y2="40"/><line x1="263" y1="40" x2="266" y2="40"/>
+    <!-- Particle 3 -->
+    <circle cx="52" cy="46" r="4.5" opacity="0.65"/>
+    <line x1="52" y1="39" x2="52" y2="41"/><line x1="52" y1="51" x2="52" y2="53"/>
+    <line x1="45" y1="46" x2="47" y2="46"/><line x1="57" y1="46" x2="59" y2="46"/>
+  </g>
+  <g fill="#BFA68D" opacity="0.65">
+    <circle cx="105" cy="42" r="2.2"/><circle cx="195" cy="54" r="2.6"/>
+    <circle cx="222" cy="34" r="1.8"/><circle cx="308" cy="48" r="2.4"/>
+    <circle cx="80" cy="64" r="1.8"/><circle cx="282" cy="68" r="2.0"/>
+    <circle cx="128" cy="52" r="1.6"/><circle cx="326" cy="70" r="1.6"/>
+  </g>
+
+  <!-- Figure 1 (Left - Man wearing protective mask) -->
+  <g stroke="#6B5645" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Torso / Blazer -->
+    <path d="M56 190 C58 156, 72 140, 96 136 L124 136 C150 140, 166 156, 170 190 Z" fill="#DECBB7"/>
+    <!-- Shirt & Lapels -->
+    <path d="M98 136 L112 168 L124 136 Z" fill="#F8F3EC"/>
+    <path d="M92 137 L106 164 L96 168 L84 146" fill="#D2BCA5"/>
+    <path d="M128 137 L116 164 L126 168 L138 146" fill="#D2BCA5"/>
+    <!-- Neck -->
+    <rect x="103" y="122" width="16" height="16" rx="4" fill="#F2D7C0"/>
+    <!-- Head -->
+    <ellipse cx="110" cy="96" rx="22" ry="26" fill="#F4DAC4"/>
+    <!-- Hair -->
+    <path d="M88 92 C86 72, 100 62, 118 65 C132 67, 136 80, 132 93 C128 82, 118 77, 102 79 C94 80, 90 85, 88 92 Z" fill="#7C6350"/>
+    <!-- Eyebrows & Worried Eyes -->
+    <path d="M100 88 Q105 86 109 88" fill="none" stroke-width="1.3"/>
+    <path d="M117 88 Q122 86 126 88" fill="none" stroke-width="1.3"/>
+    <circle cx="105" cy="93" r="1.6" fill="#5A4637" stroke="none"/>
+    <circle cx="121" cy="93" r="1.6" fill="#5A4637" stroke="none"/>
+    <!-- Medical Mask -->
+    <path d="M94 100 Q113 96 130 100 L127 117 Q112 124 96 117 Z" fill="#FFFFFF" stroke="#5A7E7B" stroke-width="1.4"/>
+    <path d="M97 106 Q112 108 128 106" stroke="#C5D5D3" stroke-width="1.1"/>
+    <path d="M98 112 Q112 114 126 112" stroke="#C5D5D3" stroke-width="1.1"/>
+    <!-- Ear & Mask Strap -->
+    <path d="M88 96 C84 96, 84 105, 89 106" fill="#F2D7C0"/>
+    <line x1="88" y1="100" x2="95" y2="102" stroke="#5A7E7B" stroke-width="1.2"/>
+    <!-- Raised Hand near mask -->
+    <path d="M142 190 L132 146 L116 128 C112 123, 120 117, 126 122 L144 139 L158 190" fill="#DECBB7"/>
+    <ellipse cx="121" cy="123" rx="8" ry="7" fill="#F4DAC4"/>
+  </g>
+
+  <!-- Figure 2 (Right - Woman wearing protective mask) -->
+  <g stroke="#6B5645" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Back Hair -->
+    <path d="M214 106 C206 128, 210 144, 224 148 L266 146 C276 138, 276 114, 266 96 Z" fill="#8B705B"/>
+    <!-- Coat / Shoulders -->
+    <path d="M196 190 C200 162, 214 148, 236 146 L256 146 C278 148, 290 164, 294 190 Z" fill="#CFD7D4"/>
+    <path d="M236 146 L246 172 L256 146 Z" fill="#F8F5F0"/>
+    <!-- Neck -->
+    <rect x="239" y="132" width="14" height="16" rx="4" fill="#F5DEC9"/>
+    <!-- Head -->
+    <ellipse cx="244" cy="110" rx="20" ry="23" fill="#F6DFCA"/>
+    <!-- Front Hair -->
+    <path d="M224 108 C222 88, 236 80, 252 84 C264 87, 267 98, 264 110 C258 98, 246 94, 234 98 C228 100, 225 104, 224 108 Z" fill="#8B705B"/>
+    <!-- Eyes -->
+    <circle cx="236" cy="107" r="1.5" fill="#5A4637" stroke="none"/>
+    <circle cx="250" cy="107" r="1.5" fill="#5A4637" stroke="none"/>
+    <!-- Medical Mask -->
+    <path d="M227 113 Q243 110 258 113 L256 128 Q242 134 229 128 Z" fill="#FFFFFF" stroke="#5A7E7B" stroke-width="1.4"/>
+    <path d="M230 119 Q243 121 256 119" stroke="#C5D5D3" stroke-width="1.0"/>
+    <path d="M231 124 Q243 126 254 124" stroke="#C5D5D3" stroke-width="1.0"/>
+    <!-- Hand gently covering mask -->
+    <path d="M214 190 L224 152 L236 134 C240 129, 247 133, 243 139 L232 158 L226 190" fill="#CFD7D4"/>
+    <ellipse cx="239" cy="134" rx="7" ry="6" fill="#F6DFCA"/>
+  </g>
+</svg>
